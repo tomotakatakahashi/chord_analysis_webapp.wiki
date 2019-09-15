@@ -7,3 +7,4 @@ Welcome to the chord_analysis_webapp wiki!
 - Construct a pipeline of continuous delivery
 - Apply CSS (Bootstrap)
 - Improve UI
+- SEO (e.g. Page Descripton, etc.)
