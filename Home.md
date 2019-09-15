@@ -8,4 +8,4 @@ Welcome to the chord_analysis_webapp wiki!
 - Apply CSS (Bootstrap)
 - Improve UI
 - SEO (e.g. Page Descripton, etc.)
-- Add a sample audio
+- Add a sample audio which allows us to try without uploading any sound file
