@@ -10,3 +10,4 @@ Welcome to the chord_analysis_webapp wiki!
 - [ ] SEO (e.g. Page Description, etc.)
 - [x] Add a sample audio which allows us to try without uploading any sound file
 - [ ] Check syntax by HTML lint
+- [ ] Download as a CSS
