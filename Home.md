@@ -7,5 +7,6 @@ Welcome to the chord_analysis_webapp wiki!
 - [ ] Construct a pipeline of continuous delivery
 - [ ] Apply CSS (Bootstrap)
 - [ ] Improve UI
-- [ ] SEO (e.g. Page Descripton, etc.)
+- [ ] SEO (e.g. Page Description, etc.)
 - [x] Add a sample audio which allows us to try without uploading any sound file
+- [ ] Check syntax by HTML lint
