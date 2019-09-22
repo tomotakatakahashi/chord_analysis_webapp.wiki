@@ -10,7 +10,7 @@ Welcome to the chord_analysis_webapp wiki!
 - [x] Improve UI
 - [x] Add basic SEO (e.g. Page Description, etc.)
 - [x] Add a sample audio which allows us to try without uploading any sound file
-- [ ] Check syntax by HTML lint
-- [ ] Download as a CSV
+- [x] Check syntax by HTML lint
+- [x] Download as a CSV
 - [x] Make an ABOUT page
 - [x] Add Google Analytics
